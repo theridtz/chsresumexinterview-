@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHS ECG Workshop — TLDR</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #f5f5f0;
+    color: #1a1a1a;
+    padding: 40px 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .header {
+    margin-bottom: 36px;
+  }
+  .tag {
+    display: inline-block;
+    background: #1a1a2e;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+  .subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-top: 4px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #1a1a2e;
+    margin: 32px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #1a1a2e;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  thead tr {
+    background: #1a1a2e;
+    color: #fff;
+  }
+  thead th {
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+  tbody tr:nth-child(even) { background: #f9f9f7; }
+  tbody tr:hover { background: #eef0f8; }
+  td {
+    padding: 11px 14px;
+    vertical-align: top;
+    border-bottom: 1px solid #ebebeb;
+    line-height: 1.5;
+  }
+  .lo-code {
+    display: inline-block;
+    background: #1a1a2e;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-bottom: 4px;
+  }
+  .time-badge {
+    display: inline-block;
+    background: #e8e8f0;
+    color: #1a1a2e;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .recess-row td {
+    background: #f0f4ff;
+    color: #888;
+    font-style: italic;
+    font-size: 13px;
+    text-align: center;
+  }
+  .seg-name {
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 2px;
+  }
+  .lo-pill {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 700;
+    background: #e8e8f0;
+    color: #1a1a2e;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-right: 3px;
+  }
+  .footer {
+    margin-top: 28px;
+    font-size: 12px;
+    color: #999;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="tag">TLDR Summary</div>
+  <h1>ECG Workshop: Resume Writing &amp; Interview Skills</h1>
+  <div class="subtitle">Catholic High School (Secondary) · Level 4 · 4.5 hrs (0830–1300)</div>
+</div>
+
+<!-- TABLE 1: LEARNING OUTCOMES -->
+<h2>Learning Outcomes</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width:60px">#</th>
+      <th>Students will be able to…</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="lo-code">LO1</span></td>
+      <td>Draw on RIASEC insights to identify relevant strengths, skills, and experiences for resume content and interview responses.</td>
+    </tr>
+    <tr>
+      <td><span class="lo-code">LO2</span></td>
+      <td>Produce a complete, context-specific resume tailored to a post-secondary application scenario.</td>
+    </tr>
+    <tr>
+      <td><span class="lo-code">LO3</span></td>
+      <td>Present experiences, strengths, and contributions clearly and consistently across both resume content and interview responses.</td>
+    </tr>
+    <tr>
+      <td><span class="lo-code">LO4</span></td>
+      <td>Demonstrate appropriate interview etiquette, structure, and communication skills in a simulated interview setting.</td>
+    </tr>
+    <tr>
+      <td><span class="lo-code">LO5</span></td>
+      <td>Apply interview frameworks (e.g. STAR) to respond effectively to interview questions, including behavioural questions.</td>
+    </tr>
+    <tr>
+      <td><span class="lo-code">LO6</span></td>
+      <td>Participate in a group mock interview and reflect on feedback received to improve their responses.</td>
+    </tr>
+    <tr>
+      <td><span class="lo-code">LO7</span></td>
+      <td>Upload their completed resume to the school digital portfolio platform (Google Sites).</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- TABLE 2: SCHEDULE -->
+<h2>Programme Schedule</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width:110px">Time</th>
+      <th style="width:160px">Segment</th>
+      <th>Key Messaging</th>
+      <th>Takeaways</th>
+      <th style="width:90px">LOs</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="time-badge">0830–0845</span></td>
+      <td><div class="seg-name">Explore Your RIASEC Career Path</div></td>
+      <td>Reconnect with RIASEC self-knowledge from Term 1. Most careers blend multiple types. Use personal strengths as resume-ready evidence.</td>
+      <td>Shortlist 3–5 career pathways aligned to your profile; translate RIASEC strengths into specific, concrete claims.</td>
+      <td><span class="lo-pill">LO1</span><span class="lo-pill">LO3</span></td>
+    </tr>
+    <tr>
+      <td><span class="time-badge">0845–0905</span></td>
+      <td><div class="seg-name">Understand ATS &amp; Job Descriptions</div></td>
+      <td>Most resumes are filtered by AI before a human reads them. The job description is your question paper — every keyword is a question your resume must answer.</td>
+      <td>Leave with a personalised ATS Checklist of 8–10 keywords that must appear in the resume.</td>
+      <td><span class="lo-pill">LO1</span><span class="lo-pill">LO2</span></td>
+    </tr>
+    <tr>
+      <td><span class="time-badge">0905–0915</span></td>
+      <td><div class="seg-name">Elements of a Resume</div></td>
+      <td>Resume structure is a strategic decision, not a formatting convention. Every section answers a specific question in the recruiter's mind.</td>
+      <td>Know the recommended section order and writing tips for Personal Statement, CCA roles, and Skills — all informed by the ATS Checklist.</td>
+      <td><span class="lo-pill">LO2</span><span class="lo-pill">LO3</span></td>
+    </tr>
+    <tr>
+      <td><span class="time-badge">0915–0930</span></td>
+      <td><div class="seg-name">5 Secrets to a Killer Resume</div></td>
+      <td>A resume is not a record of what you've done — it's a targeted argument for why you're the right fit. Vague language is invisible; specificity and evidence create memorability.</td>
+      <td>Apply the 5 Secrets: Be Specific · Make it Measurable · Use XYZ Formula · Mirror ATS Keywords · Hook in 6 Seconds.</td>
+      <td><span class="lo-pill">LO2</span><span class="lo-pill">LO3</span></td>
+    </tr>
+    <tr>
+      <td><span class="time-badge">0930–1015</span></td>
+      <td><div class="seg-name">Write Your Resume (Canva or Claude)</div></td>
+      <td>Knowing the principles and executing under pressure are different challenges. Every student leaves with a submission-ready document. Skilled prompting is a transferable skill.</td>
+      <td>A complete, ATS-verified, peer-reviewed resume — exported as PDF and uploaded to Google Sites portfolio.</td>
+      <td><span class="lo-pill">LO2</span><span class="lo-pill">LO3</span><span class="lo-pill">LO7</span></td>
+    </tr>
+    <tr>
+      <td><span class="time-badge">1015–1030</span></td>
+      <td><div class="seg-name">Interview Round Robin</div></td>
+      <td>Question recognition is the fastest advantage an interviewee can develop. Identify the type in real time and deploy the right strategy — across 6 question types in live peer pairs.</td>
+      <td>Know and apply formulas for all 6 question types: Open · STAR Behavioural · Situational · Motivational · Competency · Industry-Based.</td>
+      <td><span class="lo-pill">LO4</span><span class="lo-pill">LO5</span></td>
+    </tr>
+    <tr class="recess-row">
+      <td colspan="5">☕ Recess — 1030 to 1100</td>
+    </tr>
+    <tr>
+      <td><span class="time-badge">1100–1300</span></td>
+      <td><div class="seg-name">Mock Panel Interview &amp; Closing Debrief</div></td>
+      <td>One high-quality round under real conditions is worth more than ten rehearsals. The resume you built today is your script. Feedback received with openness signals the growth mindset selectors look for.</td>
+      <td>Complete a live panel interview (min. 3 questions); receive GOS feedback (Gems · Opportunities · Suggestions); close with a 3–2–1 reflection and one concrete next action.</td>
+      <td><span class="lo-pill">LO4</span><span class="lo-pill">LO5</span><span class="lo-pill">LO6</span><span class="lo-pill">LO7</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="footer">Aktivate · Catholic High School ECG Workshop 2026</div>
+
+</body>
+</html>
